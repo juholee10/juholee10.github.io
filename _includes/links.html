@@ -1,0 +1,7 @@
+{%- if include.links %}
+<div class="item-links">
+  {%- for l in include.links %}
+  <a class="pill" href="{{ l.url | relative_url }}"><span lang="en">{{ l.label }}</span><span lang="ko">{{ l.label_ko | default: l.label }}</span></a>
+  {%- endfor %}
+</div>
+{%- endif %}

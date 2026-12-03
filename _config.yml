@@ -1,218 +1,25 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve -l -H localhost`. If you change this file, please restart the
-# server process.
+# Site settings. Restart `jekyll serve` after editing this file.
+title: "Juho Lee"
+description: "Juho Lee: research papers and code."
+url: https://juholee10.github.io
+baseurl: ""
+timezone: Asia/Seoul
 
-# Basic Site Settings
-locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Juho Lee"
-title_separator          : "-"
-name                     : &name "Juho Lee"
-description              : &description "Juho Lee - research, projects, and essays"
-url                      : https://juholee10.github.io
-baseurl                  : "" # leave empty for a <username>.github.io site
-repository               : "juholee10/juholee10.github.io"
-
-# Site Author - The following control what appear as part of the author content on the side bar.
-#               If a field is blank the icon and link will not appear, otherwise it will be shown.
-#               Additional customization can be done by editing /_includes/author-profile.html
 author:
-  # Biographic information
-  avatar           : "profile.png"   # upload your photo to images/profile.png, or leave blank
-  name             : "Juho Lee"
-  pronouns         :
-  bio              : "High school student"
-  location         : "Seoul, South Korea"
-  employer         : "Seoul Academy Upper Division"               # e.g. your school name, or leave blank
-  uri              :
-  email            : "legorjuho@gmail.com"
+  name: "Juho Lee"
+  name_ko: "이주호"
+  # Put a square photo at images/profile.jpg and set this to "profile.jpg".
+  # Leave blank to show no photo.
+  avatar: ""
+  email: "legorjuho@gmail.com"
+  github: "juholee10"
 
-  # Academic websites
-  academia         :
-  arxiv            :                 # add your arXiv author page once the paper is up
-  googlescholar    :
-  inspire-hep      :
-  impactstory      :
-  orcid            :                 # e.g. "https://orcid.org/0000-0000-0000-0000"
-  semantic         :
-  ssrn             :
-  pubmed           :
-  researchgate     :
-  scopus           :
-  zotero           :
-
-  # Repositories and software development
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  github           : "juholee10"
-  kaggle           :
-  stackoverflow    :
-
-  # Social media
-  artstation       :
-  bluesky          :
-  facebook         :
-  flickr           :
-  foursquare       :
-  goodreads        :
-  google_plus      :
-  keybase          :
-  instagram        :
-  lastfm           :
-  linkedin         :
-  mastodon         :
-  medium           :
-  pinterest        :
-  soundcloud       :
-  steam            :
-  telegram         :
-  tumblr           :
-  twitter          :
-  vine             :
-  weibo            :
-  wikipedia        :
-  xing             :
-  youtube          :
-  zhihu            :
-
-# Publication Category - The following the list of publication categories and their headings
+# Section headings on the home page, in display order.
 publication_category:
   manuscripts:
-    title: 'Journal Articles'
-  math_resources:
-    title: 'Math Resources'
+    en: "Journal articles"
+    ko: "학술 논문"
 
-# Site Settings
-teaser                   :
-breadcrumbs              : false
-words_per_minute         : 160
-future                   : true
-read_more                : "disabled"
-comments:
-  provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
-  disqus:
-    shortname            :
-  discourse:
-    server               :
-  facebook:
-    appid                :
-    num_posts            :
-    colorscheme          :
-staticman:
-  allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : "gh-pages"
-  commitMessage          : "New comment."
-  filename               : comment-{@timestamp}
-  format                 : "yml"
-  moderation             : true
-  path                   : "_data/comments/{options.slug}"
-  requiredFields         : ['name', 'email', 'message']
-  transforms:
-    email                : "md5"
-  generatedFields:
-    date:
-      type               : "date"
-      options:
-        format           : "iso8601"
-atom_feed:
-  hide                   : true
-  path                   :
-
-
-# SEO Related
-google_site_verification :
-bing_site_verification   :
-alexa_site_verification  :
-yandex_site_verification :
-
-
-# Social Sharing
-twitter:
-  username               : &twitter
-facebook:
-  username               :
-  app_id                 :
-  publisher              :
-og_image                 :
-og_description           :
-social:
-  type                   : Person
-  name                   :
-  links:
-
-
-# Analytics
-analytics:
-  provider               :  "false"
-  google:
-    tracking_id          :
-
-
-# Reading Files
-include:
-  - .htaccess
-  - _pages
-  - files
-exclude:
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
-  - .bundle
-  - .github
-  - .jekyll-assets-cache
-  - .sass-cache
-  - assets/js/_main.js
-  - assets/js/plugins
-  - assets/js/vendor
-  - CHANGELOG
-  - Capfile
-  - config
-  - Dockerfile
-  - Gemfile
-  - Gruntfile.js
-  - gulpfile.js
-  - LICENSE
-  - local
-  - log
-  - node_modules
-  - package.json*
-  - Rakefile
-  - README
-  - tmp
-  - vendor
-keep_files:
-  - .git
-  - .svn
-encoding: "utf-8"
-markdown_ext: "markdown,mkdown,mkdn,mkd,md"
-
-
-# Conversion
-markdown: kramdown
-highlighter: rouge
-lsi: false
-excerpt_separator: "\n\n"
-incremental: false
-
-
-# Markdown Processing
-kramdown:
-  input: GFM
-  hard_wrap: false
-  auto_ids: true
-  footnote_nr: 1
-  entity_output: as_char
-  toc_levels: 1..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
-
-
-# These settings control the types of collections used by the template
 collections:
   publications:
     output: true
@@ -224,100 +31,26 @@ collections:
     output: true
     permalink: /:collection/:path/
 
-
-# These settings control how pages and collections are included in the site
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: false
-      share: true
-      related: true
-  # _pages
-  - scope:
-      path: ""
-      type: pages
-    values:
-      layout: single
-      author_profile: true
-  # _publications
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: false
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: false
-  # _writing
-  - scope:
-      path: ""
-      type: writing
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      share: true
-      comments: false
+  - scope: { path: "" }
+    values: { layout: page }
 
+include:
+  - _pages
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
 
-# Sass/SCSS
-sass:
-  sass_dir: _sass
-  style: compressed
-  # Hide deprecation warnings from the theme's older Sass code (output is unaffected)
-  silence_deprecations: [import, global-builtin, if-function, color-functions]
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  smart_quotes: apos,apos,quot,quot
 
-
-# Outputting
-permalink: /:categories/:title/
-timezone: Asia/Seoul
-
-
-# Plugins
 plugins:
-  - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-redirect-from
-  - jemoji
-
-# Mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-redirect-from
-  - jemoji
-
-
-# Archives
-category_archive:
-  type: liquid
-  path: /categories/
-tag_archive:
-  type: liquid
-  path: /tags/
-
-
-# HTML Compression
-compress_html:
-  clippings: all
-  ignore:
-    envs: development

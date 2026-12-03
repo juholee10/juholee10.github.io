@@ -1,0 +1,10 @@
+<div class="item">
+  <h3 class="item-title"><a href="{{ include.item.url | relative_url }}"><span lang="en">{{ include.item.title }}</span><span lang="ko">{{ include.item.title_ko | default: include.item.title }}</span></a></h3>
+  {%- if include.item.venue %}
+  <p class="item-venue"><span lang="en">{{ include.item.venue }}</span><span lang="ko">{{ include.item.venue_ko | default: include.item.venue }}</span></p>
+  {%- endif %}
+  {%- if include.item.excerpt %}
+  <p class="item-desc"><span lang="en">{{ include.item.excerpt }}</span><span lang="ko">{{ include.item.excerpt_ko | default: include.item.excerpt }}</span></p>
+  {%- endif %}
+  {%- include links.html links=include.item.links %}
+</div>

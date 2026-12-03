@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="entry">
+  <h1 class="entry-title"><span lang="en">{{ page.title }}</span><span lang="ko">{{ page.title_ko | default: page.title }}</span></h1>
+  {%- if page.venue %}
+  <p class="item-venue"><span lang="en">{{ page.venue }}</span><span lang="ko">{{ page.venue_ko | default: page.venue }}</span></p>
+  {%- endif %}
+  {%- include links.html links=page.links %}
+  <div class="entry-body">
+    {{ content }}
+  </div>
+</article>

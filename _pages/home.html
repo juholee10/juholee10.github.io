@@ -1,32 +1,52 @@
 ---
-layout: archive
+layout: default
 title: "Juho Lee"
 permalink: /
-author_profile: true
 ---
+<section class="hero">
+  {%- if site.author.avatar != "" and site.author.avatar %}
+  <img class="avatar" src="{{ '/images/' | append: site.author.avatar | relative_url }}" alt="{{ site.author.name }}" width="120" height="120">
+  {%- endif %}
+  <h1><span lang="en">{{ site.author.name }}</span><span lang="ko">{{ site.author.name_ko }}</span></h1>
+  <div class="links">
+    <a href="https://github.com/{{ site.author.github }}">{% include t.html en="github" ko="깃허브" %}</a>
+    <a href="mailto:{{ site.author.email }}">{% include t.html en="email" ko="이메일" %}</a>
+  </div>
+  <div class="bio">
+    <p lang="en">High school student at Seoul Academy Upper Division in Seoul, South Korea. My research looks at how generative models lose output diversity when they are retrained on their own samples. I wrote that paper through the Seoul Research Program, mentored by Professor <a href="https://www.haifeng-xu.com/">Haifeng Xu</a> (University of Chicago).</p>
+    <p lang="ko">Seoul Academy Upper Division(서울)에 재학 중인 고등학생입니다. 생성 모델을 자신이 만든 샘플로 반복해서 재학습시킬 때 출력의 다양성이 줄어드는 현상을 연구하고 있습니다. 이 논문은 Seoul Research Program에서 시카고대학교 <a href="https://www.haifeng-xu.com/">Haifeng Xu</a> 교수의 지도를 받아 작성했습니다.</p>
+  </div>
+</section>
 
-{% include base_path %}
+<section class="list" id="publications">
+  <h2>{% include t.html en="Publications" ko="논문" %}</h2>
+  {%- for category in site.publication_category %}
+    {%- assign posts = site.publications | where: "category", category[0] | sort: "date" | reverse %}
+    {%- if posts.size > 0 %}
+    <h3 class="list-group">{% assign label = category[1] %}{% include t.html en=label.en ko=label.ko %}</h3>
+    {%- for post in posts %}
+      {%- include item.html item=post %}
+    {%- endfor %}
+    {%- endif %}
+  {%- endfor %}
+</section>
 
-<h2>Publications</h2><hr />
-{% for category in site.publication_category %}
-  {% assign posts = site.publications | where: "category", category[0] | sort: "date" | reverse %}
-  {% if posts.size > 0 %}
-    <h3>{{ category[1].title }}</h3>
-    {% for post in posts %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endif %}
-{% endfor %}
+{%- assign projects = site.portfolio | sort: "order" %}
+{%- if projects.size > 0 %}
+<section class="list" id="projects">
+  <h2>{% include t.html en="Projects" ko="프로젝트" %}</h2>
+  {%- for post in projects %}
+    {%- include item.html item=post %}
+  {%- endfor %}
+</section>
+{%- endif %}
 
-<h2>Projects</h2><hr />
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
-{% assign writing = site.writing | sort: "date" | reverse %}
-{% if writing.size > 0 %}
-<h2>Writing</h2><hr />
-{% for post in writing %}
-  {% include archive-single.html %}
-{% endfor %}
-{% endif %}
+{%- assign writing = site.writing | sort: "date" | reverse %}
+{%- if writing.size > 0 %}
+<section class="list" id="writing">
+  <h2>{% include t.html en="Writing" ko="글" %}</h2>
+  {%- for post in writing %}
+    {%- include item.html item=post %}
+  {%- endfor %}
+</section>
+{%- endif %}
