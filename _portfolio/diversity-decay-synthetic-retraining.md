@@ -4,6 +4,8 @@ title_ko: "다양성 감소: CVAE/MNIST 실험"
 order: 2
 excerpt: "Recursive retraining of a conditional VAE on its own MNIST samples, with and without a verifier."
 excerpt_ko: "조건부 VAE를 자신이 생성한 MNIST 샘플로 반복 재학습시키는 실험으로, 검증기를 쓰는 경우와 쓰지 않는 경우를 비교합니다."
+note: 'Code for the paper <a href="/publication/2026-diversity-decay/">Modeling Diversity Decay in Synthetic Retraining</a>.'
+note_ko: '논문 <a href="/publication/2026-diversity-decay/">합성 데이터 재학습에서의 다양성 감소 모델링</a>의 코드입니다.'
 links:
   - label: "GitHub"
     url: https://github.com/juholee10/diversity-decay-synthetic-retraining

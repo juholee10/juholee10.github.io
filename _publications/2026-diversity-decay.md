@@ -8,8 +8,8 @@ authors: "Juho Lee"
 authors_ko: "이주호"
 note: 'Mentored by Professor <a href="https://www.haifeng-xu.com/">Haifeng Xu</a> (University of Chicago) through the Seoul Research Program.'
 note_ko: 'Seoul Research Program에서 시카고대학교 <a href="https://www.haifeng-xu.com/">Haifeng Xu</a> 교수의 지도를 받아 작성했습니다.'
-venue: 'Under review at the <a href="https://journaljyi.org">Journal of Youth Impact</a>'
-venue_ko: '<a href="https://journaljyi.org">Journal of Youth Impact</a> 심사 중'
+venue: 'Accepted to <a href="https://journaljyi.org">Journal of Youth Impact</a>'
+venue_ko: '<a href="https://journaljyi.org">Journal of Youth Impact</a>에 게재 확정 됨.'
 excerpt: "How the diversity of a generative model's outputs decays when it is retrained on its own samples, in a Gaussian model and a CVAE trained on MNIST."
 excerpt_ko: "생성 모델을 자신의 샘플로 재학습시킬 때 출력 다양성이 줄어드는 과정을 가우시안 모델과 MNIST로 학습한 CVAE에서 분석했습니다."
 links:

@@ -4,6 +4,8 @@ title_ko: "다양성 감소: 가우시안 시뮬레이션"
 order: 1
 excerpt: "Monte Carlo simulation of diversity decay in a 1-D Gaussian model retrained on its own samples."
 excerpt_ko: "자신의 샘플로 재학습되는 1차원 가우시안 모델에서 다양성 감소를 확인하는 몬테카를로 시뮬레이션입니다."
+note: 'Code for the paper <a href="/publication/2026-diversity-decay/">Modeling Diversity Decay in Synthetic Retraining</a>.'
+note_ko: '논문 <a href="/publication/2026-diversity-decay/">합성 데이터 재학습에서의 다양성 감소 모델링</a>의 코드입니다.'
 links:
   - label: "GitHub"
     url: https://github.com/juholee10/gaussian-toy-model
